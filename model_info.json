@@ -1,0 +1,19 @@
+{
+  "model_name": "Gradient Boosting",
+  "rows": 700,
+  "features": [
+    "App Usage Time",
+    "Screen On Time",
+    "Number of Apps Installed",
+    "Data Usage",
+    "Age"
+  ],
+  "target": "Battery Drain (mAh/day)",
+  "test_size": 0.2,
+  "random_state": 42,
+  "test_r2": 0.9541690359279167,
+  "test_mae": 143.78591511125666,
+  "test_rmse": 168.6444157507807,
+  "cv_r2_mean": 0.9562550205694584,
+  "cv_r2_std": 0.009414248620188685
+}
